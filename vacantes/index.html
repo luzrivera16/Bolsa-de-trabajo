@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolsa de trabajo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body >
+    <header>
+        <h1>Bolsa de trabajo</h1>
+        <p>Aquí puedes encontrar ofertas laborales y puedes aplicar a la oferta que te interese.</p>
+    </header>
+    <nav>
+        
+    </nav>
+    <main>
+        <section class="vacancies-section">
+            <h2>Vacantes disponibles</h2>
+            <div class="vacancy-card">
+                <h3>Gerente</h3>
+                <div class="company">Liverpool</div>
+                <div class="description">Se solicita Gerente con 3 años de experiencia en puesto similar</div>
+                <a href="vacantes/gerente.html">
+                <button class="btn-apply">Más información</button>
+                </a>
+            </div>
+
+            <div class="vacancy-card">
+                <h3>Asesor financiero</h3>
+                <div class="company">Banorte</div>
+                <div class="description">Se solicita Asesor con 2 años de experiencia en puesto y resposibilidades similares a la vacante</div>
+                <button onclick="window.location.href='vacantes/asesor.html'" class="btn-apply">Más información</button>
+            </div>
+
+            <div class="vacancy-card">
+                <h3>Promotor</h3>
+                <div class="company">BIMBO</div>
+                <div class="description">Se solicita Promotor con un año de experincia en productos del sector alimenticio</div>
+                <button onclick="promotor()" class="btn-apply" >Más información</button>
+            </div>
+
+            <div class="vacancy-card">
+                <h3>Call center</h3>
+                <div class="company">Call center de Mexico</div>
+                <div class="description">Se solicita personal para vacante de Call center, experiencia en servicio al cliente durante 1 año</div>
+                <button onclick="callcenter()" class="btn-apply">Más información</button>
+            </div>
+
+            <div class="vacancy-card">
+                <h3>Ayudante General</h3>
+                <div class="company">Waltmart</div>
+                <div class="description">Se solicita Ayudante general para tienda Waltmart, experiencia minima de 4 meses 
+                </div>
+                <button onclick="ayudante()" class="btn-apply">Más información</button>
+            </div>
+
+            <div class="vacancy-card">
+                <h3>Seguridad</h3>
+                <div class="company">Pemex</div>
+                <div class="description">Se solicita guardia de seguridad para Pemex horario de 12 horas, experiencia minima de 2 años </div>
+                <button onclick="seguridad()" class="btn-apply">Más información</button>
+            </div>
+
+        </section>
+    </main>
+    <footer>
+        Última actualización: 17-03-2026
+    </footer>
+    <script src="js/funtions.js"></script>
+</body>
+</html>
